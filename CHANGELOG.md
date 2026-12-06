@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Add dark mode: a moon/bulb toolbar button or `Cmd/Ctrl+L` inverts rendered
+  pages (white background → black, text → white) and switches the viewer chrome
+  to pdf.js's dark theme; the choice persists in the webview
+
 ## 2.1.0
 
 - Renamed to **PDF Markup** (`maxhoelper.pdf-markup`) for the VS Code Marketplace, with a new icon

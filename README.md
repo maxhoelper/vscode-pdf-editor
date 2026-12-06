@@ -13,6 +13,10 @@ current [PDF.js](https://mozilla.github.io/pdf.js/) viewer and its editing tools
 - Move, resize and delete everything you added; undo/redo with `Cmd/Ctrl+Z`
 - Save with `Cmd/Ctrl+S` — annotations are written as standard PDF
   annotations, so they show up (and stay editable) in other PDF apps too.
+- **Dark mode**: toggle with the moon/bulb toolbar button or `Cmd/Ctrl+L`;
+  pages are inverted in place (white → black) via
+  `filter: invert(1) hue-rotate(180deg)`, colors stay natural; the choice is
+  remembered per window.
 
 ## Install
 
