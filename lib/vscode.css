@@ -16,3 +16,55 @@ body {
   padding: 0;
   overflow: hidden;
 }
+
+/* ==== Dark mode (implementation ported from Office Viewer) ==== */
+
+/* Flip pdf.js' light-dark() variables so the whole UI chrome turns dark. */
+body.pdf-dark {
+  color-scheme: dark;
+}
+
+body.pdf-dark #viewerContainer,
+body.pdf-dark #mainContainer {
+  background-color: #1a1a1a;
+}
+
+/* Invert the rendered page so white -> black and black text -> white.
+   hue-rotate keeps colored content (images, diagrams) looking natural. */
+body.pdf-dark .pdfViewer .page canvas,
+body.pdf-dark #thumbnailView .thumbnailImage {
+  filter: brightness(0.92) invert(1) hue-rotate(180deg);
+}
+
+/* Dim the bright page border/shadow in dark mode. */
+body.pdf-dark .pdfViewer .page {
+  border-image: none;
+  box-shadow: 0 0 0 1px #444;
+}
+
+/* The dark mode toggle button (injected by main.mjs). */
+#darkModeToggle.toolbarButton::before {
+  content: none !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+
+#darkModeToggle.toolbarButton,
+#darkModeToggle.toolbarButton.toggled {
+  background-color: transparent !important;
+  color: var(--main-color) !important;
+}
+
+#darkModeToggle.toolbarButton:hover {
+  background-color: rgba(0 0 0 / 0.12) !important;
+}
+
+body.pdf-dark #darkModeToggle.toolbarButton:hover {
+  background-color: rgba(255 255 255 / 0.12) !important;
+}
+
+#darkModeToggle.toolbarButton svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
