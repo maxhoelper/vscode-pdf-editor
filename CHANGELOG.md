@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.0
+
+- Images can be grabbed and moved directly, without picking the image tool first, also after saving and reopening the file
+- Fix changes to already saved annotations (e.g. moving an image again) not marking the file as modified
+- Picking a tool alone no longer marks the file as modified
+- Fix pasting an image doing nothing after the image tool had been switched off
+- Undo/redo also works while no tool is active
+
 ## 2.1.0
 
 - Renamed to **PDF Markup** (`maxhoelper.pdf-markup`) for the VS Code Marketplace, with a new icon

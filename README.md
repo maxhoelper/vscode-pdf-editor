@@ -11,6 +11,7 @@ current [PDF.js](https://mozilla.github.io/pdf.js/) viewer and its editing tools
 - **Draw**: freehand ink with color, thickness and opacity
 - **Images**: paste with `Cmd/Ctrl+V`, drag & drop, or *Add image*
 - Move, resize and delete everything you added; undo/redo with `Cmd/Ctrl+Z`
+- Grab images directly to move them, even after saving and reopening the file
 - Save with `Cmd/Ctrl+S` — annotations are written as standard PDF
   annotations, so they show up (and stay editable) in other PDF apps too.
 

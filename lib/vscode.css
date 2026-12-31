@@ -16,3 +16,11 @@ body {
   padding: 0;
   overflow: hidden;
 }
+
+/* Images can be grabbed without picking a tool first (see main.mjs). */
+.annotationLayer .stampAnnotation {
+  cursor: move;
+}
+.automaticImageMode #editorStampParamsToolbar {
+  display: none;
+}
