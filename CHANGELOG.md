@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.0
+
+- New **Shapes** tool: rectangle, ellipse, line and arrow, with color, filled or outline, and line thickness; hold `Shift` for squares, circles and 45° lines
+- Shapes can be moved, resized, restyled and deleted, also after saving and reopening the file; they are saved as vector annotations that other PDF apps display
+
 ## 2.2.0
 
 - Images can be grabbed and moved directly, without picking the image tool first, also after saving and reopening the file

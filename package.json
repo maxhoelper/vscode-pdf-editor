@@ -2,7 +2,7 @@
   "name": "pdf-markup",
   "displayName": "PDF Markup",
   "description": "Annotate PDFs right in VS Code: highlight, draw, add text and images, and save them into the file.",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "publisher": "maxhoelper",
   "license": "MIT",
   "engines": {

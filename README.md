@@ -9,9 +9,12 @@ current [PDF.js](https://mozilla.github.io/pdf.js/) viewer and its editing tools
 - **Highlight** text (or draw free highlights)
 - **Text**: add text boxes anywhere
 - **Draw**: freehand ink with color, thickness and opacity
+- **Shapes**: rectangles, ellipses, lines and arrows, filled or outlined, in any
+  color and thickness. Drag to draw, `Shift` for squares, circles and 45° lines,
+  `Alt` to start a new shape on top of another one
 - **Images**: paste with `Cmd/Ctrl+V`, drag & drop, or *Add image*
 - Move, resize and delete everything you added; undo/redo with `Cmd/Ctrl+Z`
-- Grab images directly to move them, even after saving and reopening the file
+- Grab images and shapes directly to move them, even after saving and reopening the file
 - Save with `Cmd/Ctrl+S` — annotations are written as standard PDF
   annotations, so they show up (and stay editable) in other PDF apps too.
 
@@ -37,6 +40,9 @@ npm run package      # builds pdf-markup-x.y.z.vsix
   options, starts the PDF.js worker, sends "edited" to VS Code, answers save
   requests via `pdfDocument.saveDocument()`. Diagnostics go to the
   "PDF Markup" output channel.
+- `lib/shapes.mjs` – the shapes tool, which PDF.js doesn't have. Shapes are
+  drawn as SVG and saved as vector stamp annotations; their title stores what's
+  needed to edit them again.
 - `lib/pdfjs/` – unmodified PDF.js release (`pdfjs-x.y.z-dist.zip` minus the
   sample PDF, debugger and source maps).
 
